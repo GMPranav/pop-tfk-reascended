@@ -1,0 +1,11 @@
+# roll right, wait, run left, roll left; the prince's state changes are printed (0 idle, 2 walk, 4 run, 28 roll)
+new_game
+wait 20
+shot start
+action 4
+wait 50
+move l 40
+action 4
+wait 50
+shot end
+end

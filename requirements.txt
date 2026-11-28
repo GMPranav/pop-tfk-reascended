@@ -1,0 +1,6 @@
+# Needed to build the port (tools/bootstrap.py, tools/pcbuild.py) and to run the lifter tests.
+capstone>=5.0
+unicorn>=2.0
+pillow>=10.0
+# The asset baking, training and audio scripts need much more (torch, opencv-python, numpy, scipy, soundfile, ndspy, ...):
+# they run in their own environment, tools/venv.

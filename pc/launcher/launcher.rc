@@ -1,0 +1,6 @@
+1 BITMAP "assets/main.bmp"
+2 BITMAP "assets/graphics.bmp"
+3 BITMAP "assets/audio.bmp"
+4 BITMAP "assets/controls.bmp"
+5 RCDATA "assets/logo_alpha.bin"
+6 RCDATA "assets/logo_alpha_main.bin"

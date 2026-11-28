@@ -1,0 +1,30 @@
+# Names for the game's own functions (the SDK / library ones are already named in config/arm9/symbols.txt).
+# Format:  <address>  <name>  [this=<StructName>]  # description
+# `this=` says that r0 is a pointer to that struct, so tools/disarm.py can label field accesses with the names from structs.txt.
+# Add a line whenever a function has been understood; every tool (disarm, ringnames, callers) picks it up.
+0x02026e00  Hero_SetState                    this=Hero   # (hero, state, anim, flag): the only writer of Hero.state; changes the animation too
+0x02026d90  Hero_GetForward                  this=Hero   # (out vec3, hero): the way the prince faces
+0x02026fe8  Hero_GetPosPtr                   this=Hero
+0x0202c724  Hero_GetPosition                 this=Hero   # (out vec3, hero)
+0x02030b68  Hero_UpdateInput                 this=Hero   # per-frame input pipeline: gestures -> intent -> state handlers
+0x0202a05c  Hero_UpdateGestures              this=Hero   # runs the classifier for the four gesture kinds (0x40 tap down, 0x20, 0x08, 0x10)
+0x0202a094  Hero_GestureClassifier           this=Hero   # (hero, kindmask): turns the touch gesture object into timers / target positions
+0x0203126c  Hero_UpdateMoveIntent            this=Hero   # computes Hero.move_dir and Hero.move_dist from the stylus target
+0x0203e260  Hero_GroundLocomotion            this=Hero   # vtable+0x148: idle/walk/run speed modes from Hero.move_dist
+0x0203f000  Hero_IdleInput                   this=Hero   # vtable+0x20c: taps in the idle state (roll, jump, attack, ...)
+0x020334f4  Hero_StartRoll                   this=Hero   # vtable+0x130
+0x0203355c  Hero_RollUpdate                  this=Hero   # vtable+0x13c
+0x0202c7a8  Hero_ClassifyTap                 this=Hero   # (hero, which) -> 1 ahead, 2 behind, 3 above, 4 below (target vs reference position)
+0x0202c62c  Hero_GestureRecent               this=Hero   # (hero, index, &limit): is gesture timer[index] <= limit
+0x0202c648  Hero_GestureConsume              this=Hero   # (hero, index): timer[index] = never
+0x0202c65c  Hero_GestureConsumeAll           this=Hero
+0x0202c5dc  Hero_GestureTick                 this=Hero   # adds the frame time to the seven gesture timers
+0x0201e814  Gesture_IsPressed                            # (gesture object): any of the 22 control regions pressed
+0x0201e850  Gesture_RegionPressed                        # (gesture object, region index)
+0x0201dd90  Gesture_TapTimer                             # tap / hold timers of a gesture object
+0x0201e120  Gesture_DragTracker
+0x02095dcc  TouchMgr_Update                              # samples the touch panel into the touch manager object (+0x3a x, +0x3c y, +0x3e down)
+0x02096674  TouchMgr_Get
+0x02095368  TouchMgr_GetXY
+0x02095310  TouchMgr_IsPressedNow
+0x020952d0  TouchMgr_IsDown

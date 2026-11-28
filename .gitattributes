@@ -1,0 +1,2 @@
+# Keep files byte for byte: the tree mixes CRLF and LF, and several tools compare generated files exactly.
+* -text

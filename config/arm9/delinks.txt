@@ -1,0 +1,882 @@
+    .text       start:0x02000000 end:0x0210ee5c kind:code align:32
+    .exceptix   start:0x0210ee5c end:0x0210ee5c kind:rodata align:4
+    .init       start:0x0210ee5c end:0x02118e6c kind:code align:4
+    .rodata     start:0x02118e6c end:0x02120c70 kind:rodata align:4
+    .ctor       start:0x02120c70 end:0x02120f18 kind:rodata align:4
+    .data       start:0x02120f20 end:0x02135020 kind:data align:32
+    .bss        start:0x02135020 end:0x02148bc0 kind:bss align:32
+
+onyx/g000_tu000-001.cpp:
+    .text       start:0x02002580 end:0x02003ff8
+    .init       start:0x0210ee5c end:0x0210fa68
+    .ctor       start:0x02120c70 end:0x02120c74
+    .data       start:0x02121460 end:0x02121a78
+
+onyx/g001_tu001-002.cpp:
+    .text       start:0x02003ff8 end:0x02005bc4
+    .init       start:0x0210fa68 end:0x0210fbb0
+    .ctor       start:0x02120c74 end:0x02120c78
+    .data       start:0x02121a78 end:0x02121b5c
+
+onyx/g002_tu002-003.cpp:
+    .text       start:0x02005bc4 end:0x020077d0
+    .init       start:0x0210fbb0 end:0x0210fcf8
+    .ctor       start:0x02120c78 end:0x02120c7c
+    .data       start:0x02121b5c end:0x02121efc
+
+onyx/g003_tu003-004.cpp:
+    .text       start:0x020077d0 end:0x0200a014
+    .init       start:0x0210fcf8 end:0x02111144
+    .ctor       start:0x02120c7c end:0x02120c80
+    .data       start:0x02121efc end:0x02121fb4
+
+onyx/g004_tu004-005.cpp:
+    .text       start:0x0200a014 end:0x0200e104
+    .init       start:0x02111144 end:0x021112f4
+    .ctor       start:0x02120c80 end:0x02120c84
+    .data       start:0x02121fb4 end:0x02122894
+
+onyx/g005_tu005-006.cpp:
+    .text       start:0x0200e104 end:0x0200f6a8
+    .init       start:0x021112f4 end:0x0211143c
+    .ctor       start:0x02120c84 end:0x02120c88
+    .data       start:0x02122894 end:0x02122968
+
+onyx/g006_tu006-007.cpp:
+    .text       start:0x0200f6a8 end:0x0200fab0
+    .init       start:0x0211143c end:0x02111584
+    .ctor       start:0x02120c88 end:0x02120c8c
+    .data       start:0x02122968 end:0x021229e8
+
+onyx/g007_tu007-009.cpp:
+    .text       start:0x0200fab0 end:0x02010848
+    .init       start:0x02111584 end:0x0211183c
+    .ctor       start:0x02120c8c end:0x02120c94
+    .data       start:0x021229e8 end:0x02122d14
+
+onyx/g008_tu009-011.cpp:
+    .text       start:0x02010848 end:0x020154e0
+    .init       start:0x0211183c end:0x021119dc
+    .ctor       start:0x02120c94 end:0x02120c9c
+    .data       start:0x02122d14 end:0x02123424
+
+onyx/g009_tu011-013.cpp:
+    .text       start:0x020154e0 end:0x02015fa4
+    .init       start:0x021119dc end:0x02111d50
+    .ctor       start:0x02120c9c end:0x02120ca4
+    .data       start:0x02123424 end:0x021236b4
+
+onyx/g010_tu013-014.cpp:
+    .text       start:0x02015fa4 end:0x02016e24
+    .init       start:0x02111d50 end:0x02111ec0
+    .ctor       start:0x02120ca4 end:0x02120ca8
+    .data       start:0x021236b4 end:0x02123904
+
+onyx/g011_tu014-017.cpp:
+    .text       start:0x02016e24 end:0x02017e7c
+    .init       start:0x02111ec0 end:0x02112310
+    .ctor       start:0x02120ca8 end:0x02120cb4
+    .data       start:0x02123904 end:0x02123e8c
+
+onyx/g012_tu017-018.cpp:
+    .text       start:0x02017e7c end:0x020188bc
+    .init       start:0x02112310 end:0x02112480
+    .ctor       start:0x02120cb4 end:0x02120cb8
+    .data       start:0x02123e8c end:0x021240ac
+
+onyx/g013_tu018-019.cpp:
+    .text       start:0x020188bc end:0x02018c94
+    .init       start:0x02112480 end:0x021125f0
+    .ctor       start:0x02120cb8 end:0x02120cbc
+    .data       start:0x021240ac end:0x02124280
+
+onyx/g014_tu019-021.cpp:
+    .text       start:0x02018c94 end:0x020195fc
+    .init       start:0x021125f0 end:0x02112790
+    .ctor       start:0x02120cbc end:0x02120cc4
+    .data       start:0x02124280 end:0x021245c8
+
+onyx/g015_tu021-022.cpp:
+    .text       start:0x020195fc end:0x0201b7d4
+    .init       start:0x02112790 end:0x02112900
+    .ctor       start:0x02120cc4 end:0x02120cc8
+    .data       start:0x021245c8 end:0x02124a80
+
+onyx/g016_tu022-023.cpp:
+    .text       start:0x0201b7d4 end:0x0201c104
+    .init       start:0x02112900 end:0x02112930
+    .ctor       start:0x02120cc8 end:0x02120ccc
+
+onyx/g017_tu023-026.cpp:
+    .text       start:0x0201c104 end:0x0201ed28
+    .init       start:0x02112930 end:0x02112ad8
+    .ctor       start:0x02120ccc end:0x02120cd8
+    .data       start:0x02124a80 end:0x02124ed4
+
+onyx/g018_tu026-027.cpp:
+    .text       start:0x0201ed28 end:0x0201f794
+    .init       start:0x02112ad8 end:0x02112c20
+    .ctor       start:0x02120cd8 end:0x02120cdc
+    .data       start:0x02124ed4 end:0x02125004
+
+onyx/g019_tu027-028.cpp:
+    .text       start:0x0201f794 end:0x0201fa1c
+    .init       start:0x02112c20 end:0x02112d68
+    .ctor       start:0x02120cdc end:0x02120ce0
+    .data       start:0x02125004 end:0x02125094
+
+onyx/g020_tu028-029.cpp:
+    .text       start:0x0201fa1c end:0x02020198
+    .init       start:0x02112d68 end:0x02112eb0
+    .ctor       start:0x02120ce0 end:0x02120ce4
+    .data       start:0x02125094 end:0x0212514c
+
+onyx/g021_tu029-030.cpp:
+    .text       start:0x02020198 end:0x02020594
+    .init       start:0x02112eb0 end:0x02112ff8
+    .ctor       start:0x02120ce4 end:0x02120ce8
+    .data       start:0x0212514c end:0x02125228
+
+onyx/g022_tu030-031.cpp:
+    .text       start:0x02020594 end:0x02025c54
+    .init       start:0x02112ff8 end:0x02113140
+    .ctor       start:0x02120ce8 end:0x02120cec
+    .data       start:0x02125228 end:0x02125888
+
+onyx/g023_tu031-032.cpp:
+    .text       start:0x02025c54 end:0x0202794c
+    .init       start:0x02113140 end:0x021132a0
+    .ctor       start:0x02120cec end:0x02120cf0
+    .data       start:0x02125888 end:0x02125acc
+
+onyx/g024_tu032-034.cpp:
+    .text       start:0x0202794c end:0x02040dec
+    .init       start:0x021132a0 end:0x02113548
+    .ctor       start:0x02120cf0 end:0x02120cf8
+    .data       start:0x02125acc end:0x02126390
+
+onyx/g025_tu034-035.cpp:
+    .text       start:0x02040dec end:0x02042dec
+    .init       start:0x02113548 end:0x02113690
+    .ctor       start:0x02120cf8 end:0x02120cfc
+    .data       start:0x02126390 end:0x021265b0
+
+onyx/g026_tu035-036.cpp:
+    .text       start:0x02042dec end:0x02043e50
+    .init       start:0x02113690 end:0x021137d8
+    .ctor       start:0x02120cfc end:0x02120d00
+    .data       start:0x021265b0 end:0x021267a8
+
+onyx/g027_tu036-037.cpp:
+    .text       start:0x02043e50 end:0x02048a28
+    .init       start:0x021137d8 end:0x02113920
+    .ctor       start:0x02120d00 end:0x02120d04
+    .data       start:0x021267a8 end:0x02126a14
+
+onyx/g028_tu037-038.cpp:
+    .text       start:0x02048a28 end:0x02048c54
+    .init       start:0x02113920 end:0x02113a68
+    .ctor       start:0x02120d04 end:0x02120d08
+    .data       start:0x02126a14 end:0x02126ac0
+
+onyx/g029_tu038-039.cpp:
+    .text       start:0x02048c54 end:0x0204e5f4
+    .init       start:0x02113a68 end:0x02113bb0
+    .ctor       start:0x02120d08 end:0x02120d0c
+    .data       start:0x02126ac0 end:0x02126e00
+
+onyx/g030_tu039-040.cpp:
+    .text       start:0x0204e5f4 end:0x0204ed78
+    .init       start:0x02113bb0 end:0x02113cf8
+    .ctor       start:0x02120d0c end:0x02120d10
+    .data       start:0x02126e00 end:0x02126f4c
+
+onyx/g031_tu040-041.cpp:
+    .text       start:0x0204ed78 end:0x0204fc84
+    .init       start:0x02113cf8 end:0x02113e40
+    .ctor       start:0x02120d10 end:0x02120d14
+    .data       start:0x02126f4c end:0x02127044
+
+onyx/g032_tu041-042.cpp:
+    .text       start:0x0204fc84 end:0x020517a0
+    .init       start:0x02113e40 end:0x02113f88
+    .ctor       start:0x02120d14 end:0x02120d18
+    .data       start:0x02127044 end:0x021271b0
+
+onyx/g033_tu042-043.cpp:
+    .text       start:0x020517a0 end:0x02052414
+    .init       start:0x02113f88 end:0x021140d0
+    .ctor       start:0x02120d18 end:0x02120d1c
+    .data       start:0x021271b0 end:0x021272c8
+
+onyx/g034_tu043-044.cpp:
+    .text       start:0x02052414 end:0x02053bac
+    .init       start:0x021140d0 end:0x02114218
+    .ctor       start:0x02120d1c end:0x02120d20
+    .data       start:0x021272c8 end:0x02127468
+
+onyx/g035_tu044-045.cpp:
+    .text       start:0x02053bac end:0x02054244
+    .init       start:0x02114218 end:0x02114360
+    .ctor       start:0x02120d20 end:0x02120d24
+    .data       start:0x02127468 end:0x02127538
+
+onyx/g036_tu045-046.cpp:
+    .text       start:0x02054244 end:0x02055450
+    .init       start:0x02114360 end:0x021144a8
+    .ctor       start:0x02120d24 end:0x02120d28
+    .data       start:0x02127538 end:0x021276e8
+
+onyx/g037_tu046-047.cpp:
+    .text       start:0x02055450 end:0x02055c3c
+    .init       start:0x021144a8 end:0x021145f0
+    .ctor       start:0x02120d28 end:0x02120d2c
+    .data       start:0x021276e8 end:0x021277e0
+
+onyx/g038_tu047-048.cpp:
+    .text       start:0x02055c3c end:0x020574e4
+    .init       start:0x021145f0 end:0x02114738
+    .ctor       start:0x02120d2c end:0x02120d30
+    .data       start:0x021277e0 end:0x021278f8
+
+onyx/g039_tu048-049.cpp:
+    .text       start:0x020574e4 end:0x0205775c
+    .init       start:0x02114738 end:0x02114880
+    .ctor       start:0x02120d30 end:0x02120d34
+    .data       start:0x021278f8 end:0x021279a4
+
+onyx/g040_tu049-050.cpp:
+    .text       start:0x0205775c end:0x02058510
+    .init       start:0x02114880 end:0x021149c8
+    .ctor       start:0x02120d34 end:0x02120d38
+    .data       start:0x021279a4 end:0x02127a80
+
+onyx/g041_tu050-051.cpp:
+    .text       start:0x02058510 end:0x02059b20
+    .init       start:0x021149c8 end:0x02114b10
+    .ctor       start:0x02120d38 end:0x02120d3c
+    .data       start:0x02127a80 end:0x02127c08
+
+onyx/g042_tu051-052.cpp:
+    .text       start:0x02059b20 end:0x02059e28
+    .init       start:0x02114b10 end:0x02114c6c
+    .ctor       start:0x02120d3c end:0x02120d40
+    .data       start:0x02127c08 end:0x02127cc8
+
+onyx/g043_tu052-053.cpp:
+    .text       start:0x02059e28 end:0x0205b538
+    .init       start:0x02114c6c end:0x02114dcc
+    .ctor       start:0x02120d40 end:0x02120d44
+    .data       start:0x02127cc8 end:0x02127e6c
+
+onyx/g044_tu053-054.cpp:
+    .text       start:0x0205b538 end:0x0205fce8
+    .init       start:0x02114dcc end:0x02114f14
+    .ctor       start:0x02120d44 end:0x02120d48
+    .data       start:0x02127e6c end:0x02128054
+
+onyx/g045_tu054-056.cpp:
+    .text       start:0x0205fce8 end:0x020623c8
+    .init       start:0x02114f14 end:0x021150a4
+    .ctor       start:0x02120d48 end:0x02120d50
+    .data       start:0x02128054 end:0x021290e8
+
+sdk/os/os_printf.c:
+    .text       start:0x020662a0 end:0x020662c8
+
+sdk/fx/fx_mtx33.c:
+    .text       start:0x02070068 end:0x020702ac
+
+sdk/fx/fx_mtx43.c:
+    .text       start:0x020702ac end:0x02070a34
+
+sdk/fx/fx_mtx44.c:
+    .text       start:0x02070a34 end:0x020714b8
+
+sdk/fx/fx_cp.c:
+    .text       start:0x02071530 end:0x02071644
+
+sdk/fx/fx_vec.c:
+    .text       start:0x02071644 end:0x02071728
+
+sdk/fx/fx_atan.c:
+    .text       start:0x02071728 end:0x020717f8
+
+sdk/gx/gx.c:
+    .text       start:0x02071948 end:0x02071ae0
+
+sdk/gx/gxstate.c:
+    .text       start:0x02071ae0 end:0x02071b40
+
+sdk/gx/g2.c:
+    .text       start:0x0207266c end:0x020726d0
+
+sdk/gx/g3imm.c:
+    .text       start:0x020726d0 end:0x02072740
+
+sdk/gx/g3x.c:
+    .text       start:0x02072740 end:0x02072bc8
+
+sdk/gx/g3_util.c:
+    .text       start:0x02072bc8 end:0x02072c24
+
+sdk/gx/gx_load2d.c:
+    .text       start:0x02072c24 end:0x02072c7c
+
+sdk/gx/gxasm.c:
+    .text       start:0x02072c7c end:0x02072ce8
+
+sdk/os/os_irqhandler.c:
+    .text       start:0x02072ce8 end:0x02072d5c
+
+sdk/os/os_irqtable.c:
+    .text       start:0x02072d60 end:0x02072e68
+
+sdk/os/os_interrupt.c:
+    .text       start:0x02072e68 end:0x02073084
+
+sdk/os/os_spinlock.c:
+    .text       start:0x02073150 end:0x02073438
+
+sdk/stubsisd/stubs_isd.c:
+    .text       start:0x02073438 end:0x02073444
+
+sdk/os/os_context.c:
+    .text       start:0x02073dc8 end:0x02073edc
+
+sdk/os/os_message.c:
+    .text       start:0x02073efc end:0x020740f8
+
+sdk/os/os_mutex.c:
+    .text       start:0x020740f8 end:0x020742e8
+
+sdk/os/os_cache.c:
+    .text       start:0x020742e8 end:0x020743e4
+
+sdk/os/os_init.c:
+    .text       start:0x020743e4 end:0x02074404
+
+sdk/os/os_arena.c:
+    .text       start:0x0207444c end:0x02074798
+
+sdk/os/os_alloc.c:
+    .text       start:0x020747ac end:0x02074b48
+
+sdk/os/os_tcm.c:
+    .text       start:0x02074b48 end:0x02074b5c
+
+sdk/os/os_protectionuni.c:
+    .text       start:0x02074b5c end:0x02074b7c
+
+sdk/os/os_protectionreg.c:
+    .text       start:0x02074b7c end:0x02074b90
+
+sdk/os/os_exception.c:
+    .text       start:0x02074ba0 end:0x02074d38
+
+sdk/os/os_timer.c:
+    .text       start:0x02074db4 end:0x02074dd0
+
+sdk/os/os_tick.c:
+    .text       start:0x02074dd0 end:0x02074f60
+
+sdk/os/os_system.c:
+    .text       start:0x02074fe8 end:0x02075078
+
+sdk/os/os_ownerinfo.c:
+    .text       start:0x02075204 end:0x020752a4
+
+sdk/os/os_vramexclusive.c:
+    .text       start:0x020752ac end:0x02075368
+
+sdk/os/os_terminate_pro.c:
+    .text       start:0x02075378 end:0x02075384
+
+sdk/mi/mi_wram.c:
+    .text       start:0x02075384 end:0x02075394
+
+sdk/mi/mi_dma.c:
+    .text       start:0x02075394 end:0x02075718
+
+sdk/mi/mi_memory.c:
+    .text       start:0x020757f0 end:0x02075bec
+
+sdk/mi/mi_uncompress.c:
+    .text       start:0x02075bf4 end:0x02075f50
+
+sdk/mi/mi_dma_card.c:
+    .text       start:0x02075f50 end:0x02075fc4
+
+sdk/snd/snd_interface.c:
+    .text       start:0x02075fdc end:0x02076438
+
+sdk/snd/snd_main.c:
+    .text       start:0x02076438 end:0x02076470
+
+sdk/snd/snd_command.c:
+    .text       start:0x02076498 end:0x02076ba8
+
+sdk/snd/snd_alarm.c:
+    .text       start:0x02076ba8 end:0x02076c6c
+
+sdk/snd/snd_work.c:
+    .text       start:0x02076c6c end:0x02076d3c
+
+sdk/snd/snd_util.c:
+    .text       start:0x02076d3c end:0x02076dac
+
+sdk/snd/snd_bank.c:
+    .text       start:0x02076dac end:0x020771a0
+
+sdk/pxi/pxi_fifo.c:
+    .text       start:0x020772ac end:0x020774bc
+
+sdk/fs/fs_command.c:
+    .text       start:0x020774bc end:0x020776a8
+
+sdk/fs/fs_command_defau.c:
+    .text       start:0x020776a8 end:0x02078040
+
+sdk/fs/fs_archive.c:
+    .text       start:0x02078048 end:0x02078c00
+
+sdk/fs/fs_file.c:
+    .text       start:0x02078c38 end:0x02079214
+
+sdk/fs/fs_rom.c:
+    .text       start:0x02079214 end:0x0207946c
+
+sdk/fs/fs_overlay.c:
+    .text       start:0x0207946c end:0x02079804
+
+sdk/dgt/hash2.c:
+    .text       start:0x02079a98 end:0x02079ecc
+
+sdk/dgt/hmac.c:
+    .text       start:0x02079ecc end:0x0207a084
+
+sdk/dgt/sha1s-arm4cw.c:
+    .text       start:0x0207a084 end:0x0207a318
+
+sdk/cp/cp_context.c:
+    .text       start:0x0207a318 end:0x0207a394
+
+sdk/spi/tp.c:
+    .text       start:0x0207a614 end:0x0207ad1c
+
+sdk/spi/pm.c:
+    .text       start:0x0207aeb4 end:0x0207ba10
+
+sdk/rtc/external.c:
+    .text       start:0x0207ba70 end:0x0207c170
+
+sdk/rtc/convert.c:
+    .text       start:0x0207c1b8 end:0x0207c274
+
+sdk/card/card_common.c:
+    .text       start:0x0207c274 end:0x0207c5b8
+
+sdk/card/card_spi.c:
+    .text       start:0x0207c5e0 end:0x0207c928
+
+sdk/card/card_backup.c:
+    .text       start:0x0207c928 end:0x0207cc14
+
+sdk/card/card_rom.c:
+    .text       start:0x0207cd64 end:0x0207d440
+
+sdk/card/card_request.c:
+    .text       start:0x0207d458 end:0x0207d630
+
+sdk/card/card_pullout.c:
+    .text       start:0x0207d630 end:0x0207d80c
+
+sdk/wm/wm_system.c:
+    .text       start:0x0207d80c end:0x0207e148
+
+sdk/wm/wm_sync.c:
+    .text       start:0x0207e148 end:0x0207e528
+
+sdk/wm/wm_standard.c:
+    .text       start:0x0207e5ac end:0x0207eaec
+
+sdk/wm/wm_mp.c:
+    .text       start:0x0207ec5c end:0x0207eea0
+
+sdk/wm/wm_ds.c:
+    .text       start:0x0207eea0 end:0x0207f7cc
+
+sdk/wm/wm_etc.c:
+    .text       start:0x0207f7cc end:0x0207f9ac
+
+sdk/wbt/wbt_context.c:
+    .text       start:0x0207f9ac end:0x0207fa20
+
+sdk/mb/mb_parent.c:
+    .text       start:0x0207fa64 end:0x02080e40
+
+sdk/mb/mb_fileinfo.c:
+    .text       start:0x02080e40 end:0x02081b24
+
+sdk/mb/mb_common.c:
+    .text       start:0x02081b24 end:0x02081ba8
+
+sdk/mb/mb_gameinfo.c:
+    .text       start:0x02081ba8 end:0x020823e4
+
+sdk/mb/mb_wm_base.c:
+    .text       start:0x02082454 end:0x02084128
+
+sdk/mb/mb_cache.c:
+    .text       start:0x02084128 end:0x0208423c
+
+sdk/mb/mb_task.c:
+    .text       start:0x02084354 end:0x020845c8
+
+sdk/mb/mb_block.c:
+    .text       start:0x020845c8 end:0x020848dc
+
+sdk/ctrdg/ctrdg.c:
+    .text       start:0x020848dc end:0x02084bf4
+
+sdk/ctrdg/ctrdg_proc.c:
+    .text       start:0x02084bf4 end:0x02084e9c
+
+onyx/g046_tu056-058.cpp:
+    .text       start:0x02084f4c end:0x0208aca8
+    .init       start:0x021150a4 end:0x0211514c
+    .ctor       start:0x02120d50 end:0x02120d58
+
+onyx/g047_tu058-059.cpp:
+    .text       start:0x0208aca8 end:0x02090790
+    .init       start:0x0211514c end:0x02115178
+    .ctor       start:0x02120d58 end:0x02120d5c
+
+onyx/g048_tu059-060.cpp:
+    .text       start:0x02090790 end:0x02093d0c
+    .init       start:0x02115178 end:0x02115190
+    .ctor       start:0x02120d5c end:0x02120d60
+    .data       start:0x021290e8 end:0x021295ec
+
+onyx/g049_tu060-061.cpp:
+    .text       start:0x02093d0c end:0x02095020
+    .init       start:0x02115190 end:0x021151b8
+    .ctor       start:0x02120d60 end:0x02120d64
+    .data       start:0x021295ec end:0x02129924
+
+onyx/g050_tu061-062.cpp:
+    .text       start:0x02095020 end:0x02095390
+    .init       start:0x021151b8 end:0x02115208
+    .ctor       start:0x02120d64 end:0x02120d68
+
+onyx/g051_tu062-063.cpp:
+    .text       start:0x02095390 end:0x020978f4
+    .init       start:0x02115208 end:0x02115368
+    .ctor       start:0x02120d68 end:0x02120d6c
+    .data       start:0x02129924 end:0x02129a84
+
+onyx/g052_tu063-064.cpp:
+    .text       start:0x020978f4 end:0x02099374
+    .init       start:0x02115368 end:0x021154b0
+    .ctor       start:0x02120d6c end:0x02120d70
+    .data       start:0x02129a84 end:0x02129b20
+
+onyx/g053_tu064-065.cpp:
+    .text       start:0x02099374 end:0x02099fe4
+    .init       start:0x021154b0 end:0x02115620
+    .ctor       start:0x02120d70 end:0x02120d74
+    .data       start:0x02129b20 end:0x02129c4c
+
+onyx/g054_tu065-066.cpp:
+    .text       start:0x02099fe4 end:0x0209e2b4
+    .init       start:0x02115620 end:0x02115768
+    .ctor       start:0x02120d74 end:0x02120d78
+    .data       start:0x02129c4c end:0x0212a08c
+
+onyx/g055_tu066-067.cpp:
+    .text       start:0x0209e2b4 end:0x0209fcb8
+    .init       start:0x02115768 end:0x021158f0
+    .ctor       start:0x02120d78 end:0x02120d7c
+    .data       start:0x0212a08c end:0x0212a26c
+
+onyx/g056_tu067-076.cpp:
+    .text       start:0x0209fcb8 end:0x020a4380
+    .init       start:0x021158f0 end:0x02115abc
+    .ctor       start:0x02120d7c end:0x02120da0
+    .data       start:0x0212a26c end:0x0212aa1c
+
+onyx/g057_tu076-077.cpp:
+    .text       start:0x020a4380 end:0x020a5244
+    .init       start:0x02115abc end:0x02115ae8
+    .ctor       start:0x02120da0 end:0x02120da4
+    .data       start:0x0212aa1c end:0x0212abb0
+
+onyx/g058_tu077-078.cpp:
+    .text       start:0x020a5244 end:0x020a55fc
+    .init       start:0x02115ae8 end:0x02115b14
+    .ctor       start:0x02120da4 end:0x02120da8
+    .data       start:0x0212abb0 end:0x0212ac34
+
+onyx/g059_tu078-080.cpp:
+    .text       start:0x020a55fc end:0x020b32f4
+    .init       start:0x02115b14 end:0x02115b54
+    .ctor       start:0x02120da8 end:0x02120db0
+    .data       start:0x0212ac34 end:0x0212b3a4
+
+onyx/g060_tu080-081.cpp:
+    .text       start:0x020b32f4 end:0x020b3798
+    .init       start:0x02115b54 end:0x02115ba8
+    .ctor       start:0x02120db0 end:0x02120db4
+    .data       start:0x0212b3a4 end:0x0212b4ac
+
+onyx/g061_tu081-100.cpp:
+    .text       start:0x020b3798 end:0x020c8ca0
+    .init       start:0x02115ba8 end:0x0211600c
+    .ctor       start:0x02120db4 end:0x02120e00
+    .data       start:0x0212b4ac end:0x0212c8f4
+
+onyx/g062_tu100-118.cpp:
+    .text       start:0x020c8ca0 end:0x020ddc50
+    .init       start:0x0211600c end:0x0211678c
+    .ctor       start:0x02120e00 end:0x02120e48
+    .data       start:0x0212c8f4 end:0x0212f408
+
+onyx/g063_tu118-124.cpp:
+    .text       start:0x020ddc50 end:0x020e2418
+    .init       start:0x0211678c end:0x02116edc
+    .ctor       start:0x02120e48 end:0x02120e60
+    .data       start:0x0212f408 end:0x0212f5d0
+
+onyx/g064_tu124-125.cpp:
+    .text       start:0x020e2418 end:0x020e355c
+    .init       start:0x02116edc end:0x02117014
+    .ctor       start:0x02120e60 end:0x02120e64
+    .data       start:0x0212f5d0 end:0x0212f604
+
+onyx/g065_tu125-128.cpp:
+    .text       start:0x020e355c end:0x020e4e60
+    .init       start:0x02117014 end:0x021173bc
+    .ctor       start:0x02120e64 end:0x02120e70
+    .data       start:0x0212f604 end:0x0212f6f0
+
+onyx/g066_tu128-129.cpp:
+    .text       start:0x020e4e60 end:0x020e5778
+    .init       start:0x021173bc end:0x021174f4
+    .ctor       start:0x02120e70 end:0x02120e74
+    .data       start:0x0212f6f0 end:0x0212f724
+
+onyx/g067_tu129-130.cpp:
+    .text       start:0x020e5778 end:0x020e585c
+    .init       start:0x021174f4 end:0x0211762c
+    .ctor       start:0x02120e74 end:0x02120e78
+    .data       start:0x0212f724 end:0x0212f770
+
+onyx/g068_tu130-131.cpp:
+    .text       start:0x020e585c end:0x020e5a30
+    .init       start:0x0211762c end:0x02117764
+    .ctor       start:0x02120e78 end:0x02120e7c
+    .data       start:0x0212f770 end:0x0212f7bc
+
+onyx/g069_tu131-132.cpp:
+    .text       start:0x020e5a30 end:0x020e62b0
+    .init       start:0x02117764 end:0x0211789c
+    .ctor       start:0x02120e7c end:0x02120e80
+    .data       start:0x0212f7bc end:0x0212f81c
+
+onyx/g070_tu132-133.cpp:
+    .text       start:0x020e62b0 end:0x020e6d3c
+    .init       start:0x0211789c end:0x021179d4
+    .ctor       start:0x02120e80 end:0x02120e84
+    .data       start:0x0212f81c end:0x0212f87c
+
+onyx/g071_tu133-134.cpp:
+    .text       start:0x020e6d3c end:0x020e6f84
+    .init       start:0x021179d4 end:0x02117b1c
+    .ctor       start:0x02120e84 end:0x02120e88
+    .data       start:0x0212f87c end:0x0212f8e0
+
+onyx/g072_tu134-135.cpp:
+    .text       start:0x020e6f84 end:0x020e77dc
+    .init       start:0x02117b1c end:0x02117c54
+    .ctor       start:0x02120e88 end:0x02120e8c
+    .data       start:0x0212f8e0 end:0x0212f940
+
+onyx/g073_tu135-136.cpp:
+    .text       start:0x020e77dc end:0x020e8f88
+    .init       start:0x02117c54 end:0x02117d8c
+    .ctor       start:0x02120e8c end:0x02120e90
+    .data       start:0x0212f940 end:0x0212f9a0
+
+onyx/g074_tu136-137.cpp:
+    .text       start:0x020e8f88 end:0x020ea434
+    .init       start:0x02117d8c end:0x02117ed4
+    .ctor       start:0x02120e90 end:0x02120e94
+    .data       start:0x0212f9a0 end:0x0212fa04
+
+onyx/g075_tu137-138.cpp:
+    .text       start:0x020ea434 end:0x020ec0f4
+    .init       start:0x02117ed4 end:0x0211800c
+    .ctor       start:0x02120e94 end:0x02120e98
+    .data       start:0x0212fa04 end:0x0212fc08
+
+onyx/g076_tu138-139.cpp:
+    .text       start:0x020ec0f4 end:0x020eccc0
+    .init       start:0x0211800c end:0x0211817c
+    .ctor       start:0x02120e98 end:0x02120e9c
+    .data       start:0x0212fc08 end:0x0212fdf8
+
+onyx/g077_tu139-140.cpp:
+    .text       start:0x020eccc0 end:0x020ed7b0
+    .init       start:0x0211817c end:0x02118314
+    .ctor       start:0x02120e9c end:0x02120ea0
+    .data       start:0x0212fdf8 end:0x02130028
+
+onyx/g078_tu140-142.cpp:
+    .text       start:0x020ed7b0 end:0x020ee820
+    .init       start:0x02118314 end:0x0211848c
+    .ctor       start:0x02120ea0 end:0x02120ea8
+    .data       start:0x02130028 end:0x021302e8
+
+onyx/g079_tu142-145.cpp:
+    .text       start:0x020ee820 end:0x020ef1e8
+    .init       start:0x0211848c end:0x0211876c
+    .ctor       start:0x02120ea8 end:0x02120eb4
+    .data       start:0x021302e8 end:0x02130484
+
+onyx/g080_tu145-147.cpp:
+    .text       start:0x020ef1e8 end:0x020f1054
+    .init       start:0x0211876c end:0x021187d4
+    .ctor       start:0x02120eb4 end:0x02120ebc
+    .data       start:0x02130484 end:0x02130570
+
+onyx/g081_tu147-148.cpp:
+    .text       start:0x020f1054 end:0x020f14a4
+    .init       start:0x021187d4 end:0x021187fc
+    .ctor       start:0x02120ebc end:0x02120ec0
+    .data       start:0x02130570 end:0x02132bd4
+
+onyx/g082_tu148-149.cpp:
+    .text       start:0x020f14a4 end:0x020f15d0
+    .init       start:0x021187fc end:0x02118824
+    .ctor       start:0x02120ec0 end:0x02120ec4
+    .data       start:0x02132bd4 end:0x02132c30
+
+onyx/g083_tu149-150.cpp:
+    .text       start:0x020f15d0 end:0x020f1b30
+    .init       start:0x02118824 end:0x0211884c
+    .ctor       start:0x02120ec4 end:0x02120ec8
+    .data       start:0x02132c30 end:0x02132c70
+
+onyx/g084_tu150-151.cpp:
+    .text       start:0x020f1b30 end:0x020f1d04
+    .init       start:0x0211884c end:0x02118874
+    .ctor       start:0x02120ec8 end:0x02120ecc
+    .data       start:0x02132c70 end:0x02132cb4
+
+onyx/g085_tu151-152.cpp:
+    .text       start:0x020f1d04 end:0x020f2120
+    .init       start:0x02118874 end:0x021188c4
+    .ctor       start:0x02120ecc end:0x02120ed0
+    .data       start:0x02132cb4 end:0x02132d34
+
+onyx/g086_tu152-153.cpp:
+    .text       start:0x020f2120 end:0x020f223c
+    .init       start:0x021188c4 end:0x02118914
+    .ctor       start:0x02120ed0 end:0x02120ed4
+    .data       start:0x02132d34 end:0x02132db4
+
+onyx/g087_tu153-154.cpp:
+    .text       start:0x020f223c end:0x020f24b0
+    .init       start:0x02118914 end:0x02118964
+    .ctor       start:0x02120ed4 end:0x02120ed8
+    .data       start:0x02132db4 end:0x02132e34
+
+onyx/g088_tu154-155.cpp:
+    .text       start:0x020f24b0 end:0x020f2704
+    .init       start:0x02118964 end:0x021189b4
+    .ctor       start:0x02120ed8 end:0x02120edc
+    .data       start:0x02132e34 end:0x02132eb0
+
+onyx/g089_tu155-156.cpp:
+    .text       start:0x020f2704 end:0x020f2954
+    .init       start:0x021189b4 end:0x021189dc
+    .ctor       start:0x02120edc end:0x02120ee0
+    .data       start:0x02132eb0 end:0x02132edc
+
+onyx/g090_tu156-157.cpp:
+    .text       start:0x020f2954 end:0x020f2bc8
+    .init       start:0x021189dc end:0x02118a2c
+    .ctor       start:0x02120ee0 end:0x02120ee4
+    .data       start:0x02132edc end:0x02132f8c
+
+onyx/g091_tu157-158.cpp:
+    .text       start:0x020f2bc8 end:0x020f30d8
+    .init       start:0x02118a2c end:0x02118a7c
+    .ctor       start:0x02120ee4 end:0x02120ee8
+    .data       start:0x02132f8c end:0x0213303c
+
+onyx/g092_tu158-159.cpp:
+    .text       start:0x020f30d8 end:0x020f359c
+    .init       start:0x02118a7c end:0x02118acc
+    .ctor       start:0x02120ee8 end:0x02120eec
+    .data       start:0x0213303c end:0x021330d8
+
+onyx/g093_tu159-160.cpp:
+    .text       start:0x020f359c end:0x020f39bc
+    .init       start:0x02118acc end:0x02118b1c
+    .ctor       start:0x02120eec end:0x02120ef0
+    .data       start:0x021330d8 end:0x02133180
+
+onyx/g094_tu160-161.cpp:
+    .text       start:0x020f39bc end:0x020f3ca0
+    .init       start:0x02118b1c end:0x02118b6c
+    .ctor       start:0x02120ef0 end:0x02120ef4
+    .data       start:0x02133180 end:0x02133228
+
+onyx/g095_tu161-162.cpp:
+    .text       start:0x020f3ca0 end:0x020f3f18
+    .init       start:0x02118b6c end:0x02118bbc
+    .ctor       start:0x02120ef4 end:0x02120ef8
+    .data       start:0x02133228 end:0x021332a8
+
+onyx/g096_tu162-163.cpp:
+    .text       start:0x020f3f18 end:0x020f4428
+    .init       start:0x02118bbc end:0x02118c0c
+    .ctor       start:0x02120ef8 end:0x02120efc
+    .data       start:0x021332a8 end:0x02133320
+
+onyx/g097_tu163-164.cpp:
+    .text       start:0x020f4428 end:0x020f4870
+    .init       start:0x02118c0c end:0x02118c5c
+    .ctor       start:0x02120efc end:0x02120f00
+    .data       start:0x02133320 end:0x021333c0
+
+onyx/g098_tu164-165.cpp:
+    .text       start:0x020f4870 end:0x020f4f2c
+    .init       start:0x02118c5c end:0x02118cac
+    .ctor       start:0x02120f00 end:0x02120f04
+    .data       start:0x021333c0 end:0x02133520
+
+onyx/g099_tu165-166.cpp:
+    .text       start:0x020f4f2c end:0x020f51f0
+    .init       start:0x02118cac end:0x02118cfc
+    .ctor       start:0x02120f04 end:0x02120f08
+    .data       start:0x02133520 end:0x02133594
+
+onyx/g100_tu166-167.cpp:
+    .text       start:0x020f51f0 end:0x020f5394
+    .init       start:0x02118cfc end:0x02118d24
+    .ctor       start:0x02120f08 end:0x02120f0c
+    .data       start:0x02133594 end:0x021335b0
+
+onyx/g101_tu167-168.cpp:
+    .text       start:0x020f5394 end:0x020f5f24
+    .init       start:0x02118d24 end:0x02118d74
+    .ctor       start:0x02120f0c end:0x02120f10
+    .data       start:0x021335b0 end:0x02133650
+
+onyx/g102_tu168-170.cpp:
+    .text       start:0x020f5f24 end:0x0210e92c
+    .init       start:0x02118d74 end:0x02118e6c
+    .ctor       start:0x02120f10 end:0x02120f18
+    .data       start:0x02133650 end:0x02135020

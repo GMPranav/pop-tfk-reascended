@@ -1,0 +1,42 @@
+# Which 48 kHz stereo master (game/data/audio_hd/music_masters/) replaces which streamed track of the game.
+# strm_id,file,loop_start_frame[,end_frame]
+# The length of a track comes from its WAV header; end_frame is only given where the loop is cut short of the end of the file on purpose.
+# pcbuild.py copies this file to game/data/audio_hd/.
+35,Unused_master.wav,183848
+70,Main_master.wav,0
+218,World_End_master.wav,153207
+220,World_3_master.wav,310791
+223,World_4_III_master.wav,0
+224,Betrayal_master.wav,56905
+226,World_2_master.wav,61283
+228,World_4_II_master.wav,0
+236,World_1_III_master.wav,0
+237,Boss_Fight_master.wav,695998
+238,World_End_master.wav,153207
+239,World_1_master.wav,157584
+255,Boss_Fight_master.wav,695998
+259,World_1_III_master.wav,0
+267,World_1_II_master.wav,175094,1385563
+276,World_5_II_master.wav,121072
+278,World_2_II_master.wav,0
+279,World_3_III_master.wav,0
+280,Puzzle_II_master.wav,0
+281,World_3_II_master.wav,306414
+282,Puzzle_III_master.wav,0
+283,World 3_Mid_master.wav,0
+289,World_4_III_master.wav,0
+290,World_5_master.wav,193716
+291,World_5_III_master.wav,0
+292,Puzzle_III_master.wav,0
+293,World_End_master.wav,153207
+294,World 4_master.wav,0
+295,World_6_master.wav,0
+300,Main_Dialouge_master.wav,78697
+301,Main_Dialouge_II_master.wav,39396
+302,Final_Boss_master.wav,0
+303,Puzzle_master.wav,0,460302
+304,Dialouge_master.wav,0
+307,World_4_Dialouge_master.wav,0
+308,Betrayal_master.wav,56905
+309,World 4_master.wav,0
+347,Dialouge_master.wav,0

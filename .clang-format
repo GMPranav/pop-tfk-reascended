@@ -1,0 +1,21 @@
+# Style of the hand written platform layer (pc/).  Run:  tools/venv/Scripts/clang-format -i pc/*.c pc/*.h pc/launcher/launcher.c
+BasedOnStyle: LLVM
+Language: Cpp
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ColumnLimit: 140
+PointerAlignment: Right
+BreakBeforeBraces: Attach
+IndentCaseLabels: true
+AllowShortBlocksOnASingleLine: Empty
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortCaseLabelsOnASingleLine: true
+# include order matters (windows.h, and pc.h redefines getenv)
+SortIncludes: Never
+# comments carry hand aligned register tables and formulas
+ReflowComments: false
+AlignTrailingComments: true
+LineEnding: DeriveLF

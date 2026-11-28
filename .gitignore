@@ -1,0 +1,30 @@
+# The ROM and everything taken from it (never commit these)
+*.nds
+*.sav
+/extract/
+/extracted/
+/game/
+/firmware/
+
+# Build output and scratch work
+/build/
+/out/
+/scratch/
+__pycache__/
+*.pyc
+
+# Local tool chains and downloads
+/tools/venv/
+/tools/bin/
+/tools/mwcc_extract/
+/tools/nitrosdk_extract/
+/tools/w64devkit/
+/tools/mwccarm.zip
+/tools/*.7z
+
+# Reference sources (not needed to build; third_party/SDL2 is tracked)
+/third_party/box2d_201/
+/third_party/box2d_201_dl/
+
+# Manual backups
+/pc/launcher/assets_orig_bak/

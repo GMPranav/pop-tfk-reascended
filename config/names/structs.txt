@@ -1,0 +1,43 @@
+# Field layouts of the game's objects, from reverse engineering. Format:  struct <Name> [vtable=0x...]  then  <offset> <type> <name>  # note
+# tools/gen_structs.py turns this into build/generated/game_structs.h (C offsets), tools/disarm.py labels accesses with it.
+struct Hero vtable=0x0212613c
+0x010 ptr   anim_slots           # array of animation holders
+0x0b0 ptr   anim_player
+0x110 ptr   gesture              # touch gesture object (Gesture_*)
+0x178 u16   state                # 0 idle, 2 walk, 4 run, 28 roll, 0x38..0x3d = a wall / ledge family (unconfirmed)
+0x1ac vec3  move_dir             # (0, +-0x1000, 0): world Y is the horizontal axis, -0x1000 = right on screen
+0x1b8 s32   move_dist            # 20.12 fixed: stylus distance; > 0x19000 walk, > 0x4b000..0x50000 run, 0x96000 max
+0x1d4 ptr   picked               # the object under the current tap / swipe (func_020326f4 reads it)
+0x275 u8    double_tap_pending
+0x2f4 vec3  tap_target           # world position under the stylus
+0x300 vec3  tap_reference        # reference position the target is compared with
+0x330 vec3  touch_down_pos
+0x33c vec3  touch_pos
+0x370 s32   move_mode            # 2 walk .. 4 run, 5 roll
+0x38c s32   hold_time            # of the touch on the picked object
+0x390 u8    hold_flag0
+0x391 u8    hold_flag1
+0x394 u32   gesture_flags
+0x3c4 s32   gesture_timer        # [7] time since the event, timer 6 = tap
+0x3fc ptr   candidate            # the tap candidate: set together with picked
+0x42d u8    stance_flag
+struct Gesture
+0x018 u8    tap_flag             # a tap / double tap completed this frame
+struct TouchMgr
+0x038 u8    enabled
+0x03a u16   x
+0x03c u16   y
+0x03e u16   down
+struct HeroVtable                  # slots of the hero's vtable
+0x21c ptr   start_climb          # called after the ledge probe found a ledge (with the new state set)
+struct Picker                      # the touch picker, *GLOBAL_PICKER
+0x00c u32   count
+0x010 ptr   objects              # array of pickable objects
+struct Pickable                    # an object the picker knows
+0x0ac u16   flags                # bit 0: pickable
+0x0d8 u16   category             # 2: something the prince can hit, 0x20: breakable
+struct AnimPlayer
+0x088 u8    flags                # bit 0: the animation has finished
+struct Global                      # fixed addresses of the main program (not offsets)
+0x0212898a u16 frame_period        # VBlanks per game frame (2: every scene runs at 30 a second)
+0x02135190 ptr picker              # the touch picker manager

@@ -1,0 +1,138 @@
+rom_config: ../../extract/config.yaml
+build_path: ../../build
+delinks_path: ../../build/delinks
+main_module:
+  name: main
+  object: ../../build/build/arm9.bin
+  hash: 84148c3430a5f480
+  delinks: delinks.txt
+  symbols: symbols.txt
+  relocations: relocs.txt
+autoloads:
+  - kind: Itcm
+    name: itcm
+    object: ../../build/build/itcm.bin
+    hash: 39f7e7fa0ca2c13a
+    delinks: itcm/delinks.txt
+    symbols: itcm/symbols.txt
+    relocations: itcm/relocs.txt
+  - kind: Dtcm
+    name: dtcm
+    object: ../../build/build/dtcm.bin
+    hash: 6d70e6758f99ca8d
+    delinks: dtcm/delinks.txt
+    symbols: dtcm/symbols.txt
+    relocations: dtcm/relocs.txt
+overlays:
+  - id: 0
+    signed: true
+    name: ov000
+    object: ../../build/build/arm9_ov000.bin
+    hash: 694a6a0adeed79cf
+    delinks: overlays/ov000/delinks.txt
+    symbols: overlays/ov000/symbols.txt
+    relocations: overlays/ov000/relocs.txt
+  - id: 1
+    signed: true
+    name: ov001
+    object: ../../build/build/arm9_ov001.bin
+    hash: 91a6f3becac1038d
+    delinks: overlays/ov001/delinks.txt
+    symbols: overlays/ov001/symbols.txt
+    relocations: overlays/ov001/relocs.txt
+  - id: 2
+    signed: true
+    name: ov002
+    object: ../../build/build/arm9_ov002.bin
+    hash: c833892baa0c19f7
+    delinks: overlays/ov002/delinks.txt
+    symbols: overlays/ov002/symbols.txt
+    relocations: overlays/ov002/relocs.txt
+  - id: 3
+    signed: true
+    name: ov003
+    object: ../../build/build/arm9_ov003.bin
+    hash: 18b65ceae60f2d02
+    delinks: overlays/ov003/delinks.txt
+    symbols: overlays/ov003/symbols.txt
+    relocations: overlays/ov003/relocs.txt
+  - id: 4
+    signed: true
+    name: ov004
+    object: ../../build/build/arm9_ov004.bin
+    hash: a3051d1c98a8cc28
+    delinks: overlays/ov004/delinks.txt
+    symbols: overlays/ov004/symbols.txt
+    relocations: overlays/ov004/relocs.txt
+  - id: 5
+    signed: true
+    name: ov005
+    object: ../../build/build/arm9_ov005.bin
+    hash: a3051d1c98a8cc28
+    delinks: overlays/ov005/delinks.txt
+    symbols: overlays/ov005/symbols.txt
+    relocations: overlays/ov005/relocs.txt
+  - id: 6
+    signed: true
+    name: ov006
+    object: ../../build/build/arm9_ov006.bin
+    hash: a3051d1c98a8cc28
+    delinks: overlays/ov006/delinks.txt
+    symbols: overlays/ov006/symbols.txt
+    relocations: overlays/ov006/relocs.txt
+  - id: 7
+    signed: true
+    name: ov007
+    object: ../../build/build/arm9_ov007.bin
+    hash: a3051d1c98a8cc28
+    delinks: overlays/ov007/delinks.txt
+    symbols: overlays/ov007/symbols.txt
+    relocations: overlays/ov007/relocs.txt
+  - id: 8
+    signed: true
+    name: ov008
+    object: ../../build/build/arm9_ov008.bin
+    hash: a3051d1c98a8cc28
+    delinks: overlays/ov008/delinks.txt
+    symbols: overlays/ov008/symbols.txt
+    relocations: overlays/ov008/relocs.txt
+  - id: 9
+    signed: true
+    name: ov009
+    object: ../../build/build/arm9_ov009.bin
+    hash: a3051d1c98a8cc28
+    delinks: overlays/ov009/delinks.txt
+    symbols: overlays/ov009/symbols.txt
+    relocations: overlays/ov009/relocs.txt
+  - id: 10
+    signed: true
+    name: ov010
+    object: ../../build/build/arm9_ov010.bin
+    hash: a3051d1c98a8cc28
+    delinks: overlays/ov010/delinks.txt
+    symbols: overlays/ov010/symbols.txt
+    relocations: overlays/ov010/relocs.txt
+  - id: 11
+    signed: true
+    name: ov011
+    object: ../../build/build/arm9_ov011.bin
+    hash: a3051d1c98a8cc28
+    delinks: overlays/ov011/delinks.txt
+    symbols: overlays/ov011/symbols.txt
+    relocations: overlays/ov011/relocs.txt
+  - id: 12
+    signed: true
+    name: ov012
+    object: ../../build/build/arm9_ov012.bin
+    hash: a3051d1c98a8cc28
+    delinks: overlays/ov012/delinks.txt
+    symbols: overlays/ov012/symbols.txt
+    relocations: overlays/ov012/relocs.txt
+  - id: 13
+    signed: true
+    name: ov013
+    object: ../../build/build/arm9_ov013.bin
+    hash: a3051d1c98a8cc28
+    delinks: overlays/ov013/delinks.txt
+    symbols: overlays/ov013/symbols.txt
+    relocations: overlays/ov013/relocs.txt
